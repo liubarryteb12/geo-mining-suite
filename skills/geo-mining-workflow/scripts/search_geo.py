@@ -156,7 +156,7 @@ def search_and_score(
         "retmax": retmax,
         "retmode": "json",
         "tool": "geo_mining_workflow",
-        "email": "geo_scout@local.dev"
+        "email": "noreply@example.com"
     }
 
     try:
@@ -172,7 +172,7 @@ def search_and_score(
             "id": ",".join(idlist),
             "retmode": "json",
             "tool": "geo_mining_workflow",
-            "email": "geo_scout@local.dev"
+            "email": "noreply@example.com"
         }
         sum_data = fetch_eutils_with_retry(esummary_url, sum_params, headers)
         result = sum_data.get("result", {})
